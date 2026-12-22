@@ -1,0 +1,82 @@
+{
+  "goindigo.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 14,
+      "GoDaddy.com": 4,
+      "Amazon": 19,
+      "DigiCert": 1
+    }
+  },
+  "hdfc.bank.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 217,
+      "Google Trust Services": 3
+    }
+  },
+  "icici.bank.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "Sectigo Limited": 340,
+      "SSL Corporation": 3
+    }
+  },
+  "phonepe.com": {
+    "date": "2026-12-22",
+    "issuers": {
+      "GoDaddy.com": 24,
+      "Starfield Technologies": 2,
+      "Let's Encrypt": 3,
+      "DigiCert Inc": 15,
+      "DigiCert": 1,
+      "Amazon": 1
+    }
+  },
+  "paytm.com": {
+    "date": "2026-12-22",
+    "issuers": {
+      "Google Trust Services": 3,
+      "Amazon": 92,
+      "Let's Encrypt": 4,
+      "DigiCert": 16,
+      "DigiCert Inc": 11
+    }
+  },
+  "irctc.co.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 36,
+      "Amazon": 4,
+      "GlobalSign nv-sa": 15
+    }
+  },
+  "digilocker.gov.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 1
+    }
+  },
+  "npci.org.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 174
+    }
+  },
+  "airindia.com": {
+    "date": "2026-12-22",
+    "issuers": {
+      "Let's Encrypt": 6,
+      "Amazon": 22,
+      "DigiCert Inc": 12,
+      "DigiCert": 1,
+      "Sectigo Limited": 1
+    }
+  },
+  "onlinesbi.sbi.bank.in": {
+    "date": "2026-12-22",
+    "issuers": {
+      "DigiCert Inc": 1
+    }
+  }
+}

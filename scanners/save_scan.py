@@ -71,7 +71,10 @@ def show(db, title, column):
 
 
 def main():
-    files = sorted(DATA.glob("scan-*.json"))
+    # history/ holds the weekly scans. If both folders have the same date,
+    # the history one is loaded last, so it wins.
+    found = [*DATA.glob("scan-*.json"), *Path("history").glob("scan-*.json")]
+    files = sorted(found, key=lambda file: file.name)
     if not files:
         print("No scan files found. Run python scanners\\scan.py first.")
         return

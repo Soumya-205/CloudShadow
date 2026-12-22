@@ -1,0 +1,41 @@
+name: Weekly scan
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC = 8:47 AM in India
+  workflow_dispatch:       # adds a "Run workflow" button
+
+permissions:
+  contents: write          # lets the job save results to this repo
+
+concurrency: weekly-scan   # never run two scans at once
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install requests
+
+      - name: Bring back saved certificate answers
+        run: |
+          mkdir -p data history
+          cp history/cert_cache.json data/ 2>/dev/null || true
+
+      - name: Run the scan
+        run: python -u scanners/scan.py
+
+      - name: Save the results to the repo
+        run: |
+          cp data/scan-*.json history/
+          cp data/cert_cache.json history/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history
+          git diff --cached --quiet || git commit -m "Add weekly scan"
+          git pull --rebase
+          git push
