@@ -1,0 +1,1839 @@
+{
+  "date": "2026-12-23",
+  "services": {
+    "IndiGo": {
+      "sector": "Airlines",
+      "final_host": "www.goindigo.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 4,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 19"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "homepage did not load (ReadTimeout)"
+      ]
+    },
+    "Air India": {
+      "sector": "Airlines",
+      "final_host": "www.airindia.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 22"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "Air India Express": {
+      "sector": "Airlines",
+      "final_host": "www.airindiaexpress.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Azure",
+        "confidence": "Low",
+        "points": 2,
+        "also_seen": [
+          "AWS"
+        ]
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "back",
+          "provider": "Azure",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header x-akamai-transformed"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "Akasa Air": {
+      "sector": "Airlines",
+      "final_host": "www.akasaair.com",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "website name points to AWS CloudFront"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "SpiceJet": {
+      "sector": "Airlines",
+      "final_host": "www.spicejet.com",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "High",
+        "points": 4,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "SBI": {
+      "sector": "Banks",
+      "final_host": "onlinesbi.sbi.bank.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 2,
+          "seen": "F5 device cookie"
+        },
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "HDFC Bank": {
+      "sector": "Banks",
+      "final_host": "www.hdfc.bank.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "website name points to AWS CloudFront"
+        }
+      ],
+      "gaps": []
+    },
+    "ICICI Bank": {
+      "sector": "Banks",
+      "final_host": "www.icici.bank.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Azure",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Azure",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "Axis Bank": {
+      "sector": "Banks",
+      "final_host": "www.axis.bank.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Kotak Bank": {
+      "sector": "Banks",
+      "final_host": "www.kotak.bank.in",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "website name points to Cloudflare"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "PNB": {
+      "sector": "Banks",
+      "final_host": "www.pnb.bank.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Cyfuture",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Cyfuture",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Bank of Baroda": {
+      "sector": "Banks",
+      "final_host": "bankofbaroda.bank.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Web Werks",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Web Werks",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Canara Bank": {
+      "sector": "Banks",
+      "final_host": "www.canarabank.bank.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 2"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 3,
+          "seen": "cookie name starts with AWSALB"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        }
+      ],
+      "gaps": []
+    },
+    "Union Bank": {
+      "sector": "Banks",
+      "final_host": "www.unionbankofindia.bank.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "ESDS",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "ESDS",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "IndusInd Bank": {
+      "sector": "Banks",
+      "final_host": "www.indusind.bank.in",
+      "front_door": {
+        "provider": "F5 cloud",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "F5 cloud",
+          "points": 2,
+          "seen": "website is on F5 cloud's network"
+        },
+        {
+          "role": "front",
+          "provider": "F5 cloud",
+          "points": 3,
+          "seen": "website name points to F5 cloud"
+        }
+      ],
+      "gaps": []
+    },
+    "Yes Bank": {
+      "sector": "Banks",
+      "final_host": "www.yes.bank.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 28"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "homepage did not load (ReadTimeout)"
+      ]
+    },
+    "IDFC First Bank": {
+      "sector": "Banks",
+      "final_host": "www.idfcfirst.bank.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Low",
+        "points": 1,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 2"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "NPCI": {
+      "sector": "Payments",
+      "final_host": "www.npci.org.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "PhonePe": {
+      "sector": "Payments",
+      "final_host": "www.phonepe.com",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "website name points to Cloudflare"
+        }
+      ],
+      "gaps": []
+    },
+    "Paytm": {
+      "sector": "Payments",
+      "final_host": "paytm.com",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 92"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        }
+      ],
+      "gaps": []
+    },
+    "BHIM": {
+      "sector": "Payments",
+      "final_host": "www.bhimupi.org.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "CRED": {
+      "sector": "Payments",
+      "final_host": "cred.club",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 4"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        }
+      ],
+      "gaps": []
+    },
+    "MobiKwik": {
+      "sector": "Payments",
+      "final_host": "www.mobikwik.com",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "website name points to Cloudflare"
+        }
+      ],
+      "gaps": []
+    },
+    "Razorpay": {
+      "sector": "Payments",
+      "final_host": "razorpay.com",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 77"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        }
+      ],
+      "gaps": []
+    },
+    "BillDesk": {
+      "sector": "Payments",
+      "final_host": "www.billdesk.com",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "Low",
+        "points": 2,
+        "also_seen": [
+          "Sify"
+        ]
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 2,
+          "seen": "F5 device cookie"
+        },
+        {
+          "role": "back",
+          "provider": "Sify",
+          "points": 1,
+          "seen": "website is served straight through this telecom network"
+        }
+      ],
+      "gaps": []
+    },
+    "PayU": {
+      "sector": "Payments",
+      "final_host": "payu.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "certificates issued by Amazon: 32"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        }
+      ],
+      "gaps": []
+    },
+    "IRCTC": {
+      "sector": "Travel",
+      "final_host": "www.irctc.co.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "Low",
+        "points": 2,
+        "also_seen": [
+          "AWS"
+        ]
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 4"
+        },
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "MakeMyTrip": {
+      "sector": "Travel",
+      "final_host": "www.makemytrip.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "homepage did not load (ReadTimeout)",
+        "certificate log did not answer"
+      ]
+    },
+    "redBus": {
+      "sector": "Travel",
+      "final_host": "www.redbus.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 4,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 7"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "its DNS is hosted there"
+        },
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "homepage did not load (ReadTimeout)"
+      ]
+    },
+    "Ola": {
+      "sector": "Travel",
+      "final_host": "www.olacabs.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Delhi Metro": {
+      "sector": "Travel",
+      "final_host": "delhimetrorail.com",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "DigiLocker": {
+      "sector": "Government",
+      "final_host": "www.digilocker.gov.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "website name points to AWS CloudFront"
+        }
+      ],
+      "gaps": []
+    },
+    "Aadhaar (UIDAI)": {
+      "sector": "Government",
+      "final_host": "uidai.gov.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "UMANG": {
+      "sector": "Government",
+      "final_host": "web.umang.gov.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Low",
+        "points": 1,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 2"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "website name points to AWS CloudFront"
+        }
+      ],
+      "gaps": []
+    },
+    "Income Tax": {
+      "sector": "Government",
+      "final_host": "www.incometax.gov.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": []
+    },
+    "GST Portal": {
+      "sector": "Government",
+      "final_host": "www.gst.gov.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 2,
+          "seen": "F5 device cookie"
+        },
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Passport Seva": {
+      "sector": "Government",
+      "final_host": "www.passportindia.gov.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Tata Comms",
+        "confidence": "Low",
+        "points": 1,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Tata Comms",
+          "points": 1,
+          "seen": "website is served straight through this telecom network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "EPFO": {
+      "sector": "Government",
+      "final_host": "www.epfo.gov.in",
+      "front_door": {
+        "provider": "AWS CloudFront",
+        "confidence": "High",
+        "points": 8,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 2,
+          "seen": "website is on AWS CloudFront's network"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "header x-amz-cf-id"
+        },
+        {
+          "role": "front",
+          "provider": "AWS CloudFront",
+          "points": 3,
+          "seen": "website name points to AWS CloudFront"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Parivahan": {
+      "sector": "Government",
+      "final_host": "parivahan.gov.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "NIC (Govt)",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "NIC (Govt)",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "India Post": {
+      "sector": "Government",
+      "final_host": "www.indiapost.gov.in",
+      "front_door": {
+        "provider": "Tata CDN",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Tata CDN",
+          "points": 2,
+          "seen": "website is on Tata CDN's network"
+        },
+        {
+          "role": "front",
+          "provider": "Tata CDN",
+          "points": 3,
+          "seen": "website name points to Tata CDN"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "ABDM (ABHA)": {
+      "sector": "Government",
+      "final_host": "abdm.gov.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "NSE": {
+      "sector": "Finance",
+      "final_host": "www.nseindia.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Low",
+        "points": 1,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        }
+      ],
+      "gaps": []
+    },
+    "BSE": {
+      "sector": "Finance",
+      "final_host": "www.bseindia.com",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 11,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header akamai-grn"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "header x-akamai-transformed"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Zerodha": {
+      "sector": "Finance",
+      "final_host": "zerodha.com",
+      "front_door": {
+        "provider": "Cloudflare",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "AWS",
+        "confidence": "Low",
+        "points": 1,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "AWS",
+          "points": 1,
+          "seen": "certificates issued by Amazon: 1"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 2,
+          "seen": "website is on Cloudflare's network"
+        },
+        {
+          "role": "front",
+          "provider": "Cloudflare",
+          "points": 3,
+          "seen": "header cf-ray"
+        }
+      ],
+      "gaps": []
+    },
+    "LIC": {
+      "sector": "Finance",
+      "final_host": "licindia.in",
+      "front_door": {
+        "provider": "Tata CDN",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Unknown",
+        "confidence": "None",
+        "points": 0,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "front",
+          "provider": "Tata CDN",
+          "points": 2,
+          "seen": "website is on Tata CDN's network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Jio": {
+      "sector": "Telecom",
+      "final_host": "www.jio.com",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    },
+    "Airtel": {
+      "sector": "Telecom",
+      "final_host": "www.airtel.in",
+      "front_door": {
+        "provider": "Akamai",
+        "confidence": "High",
+        "points": 5,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "Medium",
+        "points": 2,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 2,
+          "seen": "bare domain is on this network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 2,
+          "seen": "website is on Akamai's network"
+        },
+        {
+          "role": "front",
+          "provider": "Akamai",
+          "points": 3,
+          "seen": "website name points to Akamai"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "Vi": {
+      "sector": "Telecom",
+      "final_host": "www.myvi.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "certificate log did not answer"
+      ]
+    },
+    "BSNL": {
+      "sector": "Telecom",
+      "final_host": "www.bsnl.co.in",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Own datacenter",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Own datacenter",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": [
+        "homepage did not load (ConnectTimeout)",
+        "certificate log did not answer"
+      ]
+    },
+    "Apollo 24/7": {
+      "sector": "Health",
+      "final_host": "www.apollo247.com",
+      "front_door": {
+        "provider": "No CDN seen",
+        "confidence": "Medium",
+        "points": 0,
+        "also_seen": []
+      },
+      "backend": {
+        "provider": "Google Cloud",
+        "confidence": "High",
+        "points": 3,
+        "also_seen": []
+      },
+      "clues": [
+        {
+          "role": "back",
+          "provider": "Google Cloud",
+          "points": 3,
+          "seen": "website is served straight from this network"
+        }
+      ],
+      "gaps": []
+    }
+  }
+}

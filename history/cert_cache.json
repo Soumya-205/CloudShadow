@@ -185,5 +185,67 @@
       "GlobalSign nv-sa": 1,
       "Entrust Limited": 2
     }
+  },
+  "jio.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "GoDaddy.com": 620,
+      "DigiCert Inc": 2,
+      "GlobalSign nv-sa": 3
+    }
+  },
+  "spicejet.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Let's Encrypt": 2,
+      "Amazon": 1,
+      "DigiCert Inc": 4
+    }
+  },
+  "canarabank.bank.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "eMudhra Technologies Limited": 2,
+      "GlobalSign nv-sa": 17,
+      "DigiCert Inc": 10,
+      "Sectigo Limited": 1,
+      "Amazon": 2
+    }
+  },
+  "incometax.gov.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "DigiCert Inc": 7,
+      "Sectigo Limited": 1
+    }
+  },
+  "payu.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Amazon": 32,
+      "Let's Encrypt": 13,
+      "DigiCert Inc": 7
+    }
+  },
+  "parivahan.gov.in": {
+    "date": "2026-12-23",
+    "issuers": {}
+  },
+  "zerodha.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Google Trust Services": 2,
+      "DigiCert": 2,
+      "Amazon": 1,
+      "Sectigo Limited": 1
+    }
+  },
+  "apollo247.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Google Trust Services": 2,
+      "Let's Encrypt": 1,
+      "GoDaddy.com": 1
+    }
   }
 }
