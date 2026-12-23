@@ -1,0 +1,51 @@
+name,sector,website,domain
+IndiGo,Airlines,www.goindigo.in,goindigo.in
+Air India,Airlines,www.airindia.com,airindia.com
+Air India Express,Airlines,www.airindiaexpress.com,airindiaexpress.com
+Akasa Air,Airlines,www.akasaair.com,akasaair.com
+SpiceJet,Airlines,www.spicejet.com,spicejet.com
+SBI,Banks,www.onlinesbi.sbi,onlinesbi.sbi
+HDFC Bank,Banks,www.hdfcbank.com,hdfcbank.com
+ICICI Bank,Banks,www.icicibank.com,icicibank.com
+Axis Bank,Banks,www.axis.bank.in,axis.bank.in
+Kotak Bank,Banks,www.kotak.bank.in,kotak.bank.in
+PNB,Banks,www.pnb.bank.in,pnb.bank.in
+Bank of Baroda,Banks,www.bankofbaroda.bank.in,bankofbaroda.bank.in
+Canara Bank,Banks,www.canarabank.bank.in,canarabank.bank.in
+Union Bank,Banks,www.unionbankofindia.bank.in,unionbankofindia.bank.in
+IndusInd Bank,Banks,www.indusind.bank.in,indusind.bank.in
+Yes Bank,Banks,www.yes.bank.in,yes.bank.in
+IDFC First Bank,Banks,www.idfcfirst.bank.in,idfcfirst.bank.in
+NPCI,Payments,www.npci.org.in,npci.org.in
+PhonePe,Payments,www.phonepe.com,phonepe.com
+Paytm,Payments,www.paytm.com,paytm.com
+BHIM,Payments,www.bhimupi.org.in,bhimupi.org.in
+CRED,Payments,cred.club,cred.club
+MobiKwik,Payments,www.mobikwik.com,mobikwik.com
+Razorpay,Payments,razorpay.com,razorpay.com
+BillDesk,Payments,www.billdesk.com,billdesk.com
+PayU,Payments,payu.in,payu.in
+IRCTC,Travel,www.irctc.co.in,irctc.co.in
+MakeMyTrip,Travel,www.makemytrip.com,makemytrip.com
+redBus,Travel,www.redbus.in,redbus.in
+Ola,Travel,www.olacabs.com,olacabs.com
+Delhi Metro,Travel,www.delhimetrorail.com,delhimetrorail.com
+DigiLocker,Government,www.digilocker.gov.in,digilocker.gov.in
+Aadhaar (UIDAI),Government,uidai.gov.in,uidai.gov.in
+UMANG,Government,web.umang.gov.in,umang.gov.in
+Income Tax,Government,www.incometax.gov.in,incometax.gov.in
+GST Portal,Government,www.gst.gov.in,gst.gov.in
+Passport Seva,Government,www.passportindia.gov.in,passportindia.gov.in
+EPFO,Government,www.epfindia.gov.in,epfindia.gov.in
+Parivahan,Government,parivahan.gov.in,parivahan.gov.in
+India Post,Government,www.indiapost.gov.in,indiapost.gov.in
+ABDM (ABHA),Government,abdm.gov.in,abdm.gov.in
+NSE,Finance,www.nseindia.com,nseindia.com
+BSE,Finance,www.bseindia.com,bseindia.com
+Zerodha,Finance,zerodha.com,zerodha.com
+LIC,Finance,licindia.in,licindia.in
+Jio,Telecom,www.jio.com,jio.com
+Airtel,Telecom,www.airtel.in,airtel.in
+Vi,Telecom,www.myvi.in,myvi.in
+BSNL,Telecom,www.bsnl.co.in,bsnl.co.in
+Apollo 24/7,Health,www.apollo247.com,apollo247.com

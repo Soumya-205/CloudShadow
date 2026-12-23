@@ -78,5 +78,112 @@
     "issuers": {
       "DigiCert Inc": 1
     }
+  },
+  "unionbankofindia.bank.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "GlobalSign nv-sa": 95,
+      "DigiCert Inc": 13
+    }
+  },
+  "redbus.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Amazon": 7,
+      "DigiCert Inc": 3
+    }
+  },
+  "nseindia.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "DigiCert Inc": 36,
+      "Google Trust Services": 1,
+      "Amazon": 1
+    }
+  },
+  "airindiaexpress.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Let's Encrypt": 6,
+      "Google Trust Services": 1,
+      "Amazon": 1,
+      "GlobalSign nv-sa": 1,
+      "DigiCert Inc": 1
+    }
+  },
+  "umang.gov.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Amazon": 2
+    }
+  },
+  "uidai.gov.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "eMudhra Technologies Limited": 1
+    }
+  },
+  "billdesk.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Entrust Limited": 116,
+      "DigiCert Inc": 1,
+      "GlobalSign nv-sa": 1
+    }
+  },
+  "cred.club": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Amazon": 4,
+      "DigiCert": 1,
+      "GlobalSign nv-sa": 1
+    }
+  },
+  "indusind.bank.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Sectigo Limited": 198,
+      "Let's Encrypt": 1
+    }
+  },
+  "bhimupi.org.in": {
+    "date": "2026-12-23",
+    "issuers": {}
+  },
+  "yes.bank.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "DigiCert": 1,
+      "GlobalSign nv-sa": 58,
+      "DigiCert Inc": 63,
+      "Amazon": 28,
+      "Sectigo Limited": 1
+    }
+  },
+  "mobikwik.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "GlobalSign nv-sa": 8,
+      "Amazon": 1
+    }
+  },
+  "razorpay.com": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Amazon": 77,
+      "DigiCert Inc": 38,
+      "Google Trust Services": 2,
+      "DigiCert": 1
+    }
+  },
+  "idfcfirst.bank.in": {
+    "date": "2026-12-23",
+    "issuers": {
+      "Sectigo Limited": 171,
+      "DigiCert Inc": 17,
+      "Amazon": 2,
+      "GlobalSign nv-sa": 1,
+      "Entrust Limited": 2
+    }
   }
 }
