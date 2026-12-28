@@ -348,5 +348,21 @@
     "issuers": {
       "Google Trust Services": 1
     }
+  },
+  "pnb.bank.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "DigiCert Inc": 69,
+      "GlobalSign nv-sa": 79,
+      "DigiCert": 1
+    }
+  },
+  "airtel.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "DigiCert Inc": 57,
+      "Let's Encrypt": 1,
+      "GoDaddy.com": 1
+    }
   }
 }

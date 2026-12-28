@@ -423,8 +423,7 @@
         }
       ],
       "gaps": [
-        "homepage did not load (ConnectTimeout)",
-        "certificate log did not answer"
+        "homepage did not load (ConnectTimeout)"
       ]
     },
     "Bank of Baroda": {
@@ -841,8 +840,8 @@
       },
       "backend": {
         "provider": "AWS",
-        "confidence": "Medium",
-        "points": 3,
+        "confidence": "Low",
+        "points": 1,
         "also_seen": []
       },
       "clues": [
@@ -851,12 +850,6 @@
           "provider": "AWS",
           "points": 1,
           "seen": "certificates issued by Amazon: 1"
-        },
-        {
-          "role": "back",
-          "provider": "AWS",
-          "points": 2,
-          "seen": "bare domain is on this network"
         },
         {
           "role": "front",
@@ -1406,17 +1399,17 @@
         "also_seen": []
       },
       "backend": {
-        "provider": "Own datacenter",
-        "confidence": "High",
-        "points": 3,
+        "provider": "Tata Comms",
+        "confidence": "Low",
+        "points": 1,
         "also_seen": []
       },
       "clues": [
         {
           "role": "back",
-          "provider": "Own datacenter",
-          "points": 3,
-          "seen": "website is served straight from this network"
+          "provider": "Tata Comms",
+          "points": 1,
+          "seen": "website is served straight through this telecom network"
         }
       ],
       "gaps": []
@@ -1771,9 +1764,7 @@
           "seen": "website name points to Akamai"
         }
       ],
-      "gaps": [
-        "certificate log did not answer"
-      ]
+      "gaps": []
     },
     "Vi": {
       "sector": "Telecom",
