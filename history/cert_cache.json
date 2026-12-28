@@ -247,5 +247,54 @@
       "Let's Encrypt": 1,
       "GoDaddy.com": 1
     }
+  },
+  "passportindia.gov.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Sectigo Limited": 1
+    }
+  },
+  "bankofbaroda.bank.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "GlobalSign nv-sa": 34,
+      "DigiCert Inc": 4
+    }
+  },
+  "epfo.gov.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Amazon": 2
+    }
+  },
+  "makemytrip.com": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Google Trust Services": 1,
+      "GoDaddy.com": 8,
+      "Amazon": 2,
+      "DigiCert Inc": 11
+    }
+  },
+  "indiapost.gov.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "eMudhra Technologies Limited": 1
+    }
+  },
+  "abdm.gov.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "GlobalSign nv-sa": 3,
+      "Amazon": 2
+    }
+  },
+  "akasaair.com": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Amazon": 26,
+      "GoDaddy.com": 5,
+      "DigiCert Inc": 1
+    }
   }
 }
