@@ -3,6 +3,7 @@ name: Weekly scan
 on:
   schedule:
     - cron: "17 3 * * 1"   # Mondays 03:17 UTC = 8:47 AM in India
+    - cron: "43 9 * * 1"   # backup: Mondays 09:43 UTC = 3:13 PM in India
   workflow_dispatch:       # adds a "Run workflow" button
 
 permissions:
