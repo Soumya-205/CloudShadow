@@ -73,7 +73,7 @@ function Heading() {
 
 const PUFF = "M26 92C8 92 2 80 4 69 6 57 17 51 28 53 28 36 42 26 57 30 65 12 84 4 103 9 119 13 129 24 131 38 146 32 163 39 167 54 184 52 197 61 197 75 197 86 188 92 176 92Z";
 
-function Cloud({ cloud, index, isDown, onClick }) {
+function Cloud({ cloud, index, isDown, isLive, onClick }) {
   return (
     <button
       type="button"
@@ -92,7 +92,7 @@ function Cloud({ cloud, index, isDown, onClick }) {
         <path d={PUFF} transform="translate(3 6)" />
         <path d={PUFF} />
       </svg>
-      <span>{cloud.name}</span>
+      <span>{cloud.name}{isLive && <small>real outage</small>}</span>
     </button>
   );
 }
@@ -244,12 +244,67 @@ function useStreet() {
   return { street, far, wasDragged, atStart, atEnd, move };
 }
 
+// ---------- Real outages ----------
+
+// Ask our own /status page now, and again every 5 minutes.
+function useLiveStatus(onOutage) {
+  const [live, setLive] = useState(null); // null means "not checked yet"
+  const known = useRef([]); // outages that already turned their cloud grey
+  const tell = useRef(onOutage);
+
+  useEffect(() => { tell.current = onOutage; });
+  useEffect(() => {
+    async function check() {
+      try {
+        const answer = await fetch(`/status${window.location.search}`);
+        if (!answer.ok) throw new Error(`status ${answer.status}`);
+        const news = await answer.json();
+        setLive(news);
+        const companies = news.outages.map((outage) => outage.company);
+        const fresh = companies.filter((company) => !known.current.includes(company));
+        const over = known.current.filter((company) => !companies.includes(company) && !news.failed.includes(company));
+        known.current = [...known.current.filter((company) => !over.includes(company)), ...fresh];
+        if (fresh.length > 0 || over.length > 0) tell.current(fresh, over);
+      } catch {
+        setLive({ broken: true });
+      }
+    }
+    check();
+    const timer = setInterval(check, 5 * 60 * 1000);
+    return () => clearInterval(timer);
+  }, []);
+  return live;
+}
+
+function LiveNews({ live }) {
+  if (!live) return <p>Checking for real outages...</p>;
+  if (live.broken) return <p>The live check isn&apos;t working right now.</p>;
+  const time = new Date(live.checkedAt).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" });
+  return (
+    <>
+      {live.outages.map(({ company, problem }) => (
+        <p key={company}><strong>Real outage at {company}:</strong> {problem}</p>
+      ))}
+      {live.outages.length === 0 && live.checked.length > 0 && (
+        <p>{joinNames(live.checked)} report no big outage for India ({time}).</p>
+      )}
+      {live.failed.length > 0 && <p>Couldn&apos;t check {joinNames(live.failed)}.</p>}
+    </>
+  );
+}
+
 // ---------- The whole page ----------
 
 export default function Skyline({ services, day }) {
   const [down, setDown] = useState([]); // names of the clouds that are switched off
   const [picked, setPicked] = useState(null); // name of the building that was clicked
   const { street, far, wasDragged, atStart, atEnd, move } = useStreet();
+
+  // A new real outage turns its cloud grey. When it's over, the cloud comes back.
+  const live = useLiveStatus((fresh, over) => {
+    setDown((names) => [...new Set([...names, ...fresh])].filter((name) => !over.includes(name)));
+  });
+  const liveNames = live?.outages?.map((outage) => outage.company) ?? [];
 
   const clouds = placeClouds(rankCompanies(services));
   const isDark = ({ front, back }) => down.includes(front.company) || down.includes(back.company);
@@ -290,9 +345,12 @@ export default function Skyline({ services, day }) {
         {!pickedService && down.length === 0 && <p>Click a building to see what it runs on.</p>}
         <p>Best guesses from public clues. Last scan: {day}.</p>
       </div>
-      <button type="button" className="reset" disabled={down.length === 0} onClick={() => setDown([])}>
-        Turn everything back on
-      </button>
+      <div className="side">
+        <button type="button" className="reset" disabled={down.length === 0} onClick={() => setDown([])}>
+          Turn everything back on
+        </button>
+        <LiveNews live={live} />
+      </div>
 
       <div className="sky">
         <div className="drift">
@@ -302,6 +360,7 @@ export default function Skyline({ services, day }) {
               cloud={cloud}
               index={i}
               isDown={down.includes(cloud.name)}
+              isLive={liveNames.includes(cloud.name)}
               onClick={() => toggleCloud(cloud.name)}
             />
           ))}
