@@ -296,5 +296,57 @@
       "GoDaddy.com": 5,
       "DigiCert Inc": 1
     }
+  },
+  "axis.bank.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "DigiCert Inc": 409,
+      "Let's Encrypt": 1,
+      "Amazon": 3
+    }
+  },
+  "licindia.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Sectigo Limited": 2,
+      "eMudhra Technologies Limited": 3,
+      "ZeroSSL GmbH": 1,
+      "Let's Encrypt": 1,
+      "Amazon": 1
+    }
+  },
+  "myvi.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "DigiCert Inc": 28,
+      "Let's Encrypt": 6,
+      "GoDaddy.com": 6,
+      "Amazon": 6,
+      "Sectigo Limited": 1
+    }
+  },
+  "kotak.bank.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Google Trust Services": 17,
+      "Sectigo Limited": 72,
+      "Let's Encrypt": 1,
+      "Amazon": 1,
+      "SSL Corporation": 4
+    }
+  },
+  "bsnl.co.in": {
+    "date": "2026-12-28",
+    "issuers": {
+      "eMudhra Technologies Limited": 1,
+      "GoGetSSL": 10,
+      "DigiCert Inc": 2
+    }
+  },
+  "delhimetrorail.com": {
+    "date": "2026-12-28",
+    "issuers": {
+      "Google Trust Services": 1
+    }
   }
 }
